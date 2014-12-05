@@ -2,7 +2,7 @@
 
 RFDuino - Parent Directory
 
-*    tbd - Source code directory containing Arduino code
+   tbd - Source code directory containing Arduino code
 
      projectA.ino
      header.h
