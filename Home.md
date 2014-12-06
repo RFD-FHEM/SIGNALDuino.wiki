@@ -2,11 +2,11 @@
 
 RFDuino - Parent Directory
 
-   tbd - Source code directory containing Arduino code
+   RF_Receiver- Source code directory containing Arduino code
 
-     projectA.ino
-     header.h
-     implementation.cpp
+     RF_Receiver.ino
+     codeblocks project files
+
    docs - Main documentation directory
 
    schematics - some shematics used for the setup
