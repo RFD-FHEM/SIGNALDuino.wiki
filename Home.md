@@ -1,23 +1,21 @@
 # Directory Structure
 
-RFDuino - Parent Directory
+SIGNALDuino - Parent Directory
 
-   RF_Receiver- Source code directory containing Arduino code
+      SIGNALDuino.ino
+      LICENCE
+      RF_Receiver
+      README.md
+ 
+            RF_Receiver.ino   (main Sourcecode)
 
-     RF_Receiver.ino
-     codeblocks project files
-
-   docs - Main documentation directory
-
-   schematics - some shematics used for the setup
-
-   libs - This will contain all libs needed
+   src\_micro-api\libraries  - This will contain all libs needed
 
       libA - Submodule if it comes from another git repository or included here
       libC - ...
-   license
+   
 
-   README
 
-   Makefile - Has to be done to support directory structure during build
+   
+
 
