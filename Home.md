@@ -18,5 +18,5 @@ SIGNALDuino - Parent Directory
 
    
 # Serial commands
-
+[The serial commands are documented on a sperate page.](https://github.com/RFD-FHEM/SIGNALDuino/wiki/Commands)
 
