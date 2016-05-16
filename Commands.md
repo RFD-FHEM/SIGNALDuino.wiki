@@ -63,5 +63,13 @@ This is repeated 6 times, as specified after the SC command.
 
 
 
+###get uptime
 
+###get free ram 
+
+###get detector modules state
+
+###set detector modules state
+
+###get version
 
